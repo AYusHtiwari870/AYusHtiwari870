@@ -7,7 +7,9 @@
 - 🚀 Currently building **BazarKart** and **SkillBridge**.
 - 🎓 B.Tech CSE (AI), Babu Banarasi Das University, 2026.
  
-<sub>📫 [your.email@example.com](mailto:your.email@example.com)</sub>
+
+<sub>📫 [sikhartiwari93@gmail.com](mailto:sikhartiwari93@gmail.com)</sub>
+ 
  
 ---
  
